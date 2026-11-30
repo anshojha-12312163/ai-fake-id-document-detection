@@ -1,0 +1,5 @@
+# Optional: only for `train-cnn` and `face-match`
+-r requirements.txt
+torch>=2.0
+torchvision>=0.15
+facenet-pytorch>=2.5
